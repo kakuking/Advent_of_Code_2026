@@ -1,0 +1,31 @@
+# Advent of Code 2026
+
+Following [Advent of Code 2026](https://adventofcode.com/2026/). 12 days yet again, so I **will** finish.
+
+- [x] Day 1 ⭐
+- [x] Day 1 ⭐⭐
+- [ ] Day 2 ⭐
+- [ ] Day 2 ⭐⭐
+- [ ] Day 3 ⭐
+- [ ] Day 3 ⭐⭐
+- [ ] Day 4 ⭐
+- [ ] Day 4 ⭐⭐
+- [ ] Day 5 ⭐
+- [ ] Day 5 ⭐⭐
+- [ ] Day 6 ⭐
+- [ ] Day 6 ⭐⭐
+- [ ] Day 7 ⭐
+- [ ] Day 7 ⭐⭐
+- [ ] Day 8 ⭐
+- [ ] Day 8 ⭐⭐
+- [ ] Day 9 ⭐
+- [ ] Day 9 ⭐⭐
+- [ ] Day 10 ⭐
+- [ ] Day 10 ⭐⭐
+- [ ] Day 11 ⭐
+- [ ] Day 11 ⭐⭐
+- [ ] Day 12 ⭐
+- [ ] Day 12 ⭐⭐ 
+
+✨ -> AI Mark of shame....
+🌐 -> Internet usage mark of shame
