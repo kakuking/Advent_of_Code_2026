@@ -12,8 +12,8 @@ Following [Advent of Code 2026](https://adventofcode.com/2026/). 12 days yet aga
 - [x] Day 4  ⭐⭐
 - [x] Day 5  ⭐
 - [x] Day 5  ⭐⭐
-- [ ] Day 6  ⭐
-- [ ] Day 6  ⭐⭐
+- [x] Day 6  ⭐
+- [x] Day 6  ⭐⭐ ✨ purely debugging though (1 minor logic tweak hehe 😅)
 - [ ] Day 7  ⭐
 - [ ] Day 7  ⭐⭐
 - [ ] Day 8  ⭐
