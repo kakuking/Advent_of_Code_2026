@@ -64,7 +64,7 @@ class LightGrid:
         cur_border = (offset+1)%4
         for light in borders[cur_border]:
             grid[cur_point.y][cur_point.x] = light
-            cur_point = cur_point.up()
+            cur_point = cur_point.down()
             
         cur_point = Point(side_length-1-layer, side_length-1-layer)
         cur_border = (offset+2)%4
@@ -76,7 +76,7 @@ class LightGrid:
         cur_border = (offset+3)%4
         for light in borders[cur_border]:
             grid[cur_point.y][cur_point.x] = light
-            cur_point = cur_point.down()
+            cur_point = cur_point.up()
 
     def find_borders(self, connections: dict[int, list[int]], tl:int = -1, tlr:int = -1) -> list[list[int]]:
         connection_keys = list(connections.keys())

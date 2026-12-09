@@ -21,10 +21,10 @@ class Point:
         return Point(self.x+1, self.y)
     
     def up(self) -> "Point":
-        return Point(self.x, self.y+1)
+        return Point(self.x, self.y-1)
 
     def down(self) -> "Point":
-        return Point(self.x, self.y-1)
+        return Point(self.x, self.y+1)
     
     def adjacent(self) -> list["Point"]:
         return [self.left(), self.right(), self.up(), self.down()]

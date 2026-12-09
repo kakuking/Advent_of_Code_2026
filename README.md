@@ -17,7 +17,7 @@ Following [Advent of Code 2026](https://adventofcode.com/2026/). 12 days yet aga
 - [x] Day 7  ⭐
 - [x] Day 7  ⭐⭐ ✨ helped add filtering logic to remove extraneous equations
 - [x] Day 8  ⭐
-- [x] Day 8  ⭐⭐ ✨ purely debugging (wrongly implemented maths 😓)
+- [x] Day 8  ⭐⭐ ✨ purely debugging (wrongly implemented math 😓)
 - [ ] Day 9  ⭐
 - [ ] Day 9  ⭐⭐
 - [ ] Day 10 ⭐
